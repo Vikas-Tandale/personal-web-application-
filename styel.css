@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital@0;1&display=swap');
+
+
+*{
+    margin: 0;
+    padding : 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+:root{
+    --white-clr: #fff;
+    --black-clr: #000;
+    --gray-clr: #ececec;
+    --yellow-clr: #f2bf31;
+
+}
+
+.main-container{
+    background: var(--black-clr);
+    min-height: 100vh;
+}
+
+.container{
+    width: 85%;
+    background: var(--white-clr);
+    min-height: 100vh;
+    margin: auto;
+    
+}

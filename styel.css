@@ -23,8 +23,134 @@
 
 .container{
     width: 85%;
-    background: var(--white-clr);
-    min-height: 100vh;
+       min-height: 100vh;
     margin: auto;
     
 }
+
+.logo{
+    color: var(--yellow-clr);
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: .1rem;
+}
+
+.navbar{
+    height: 14vh;
+      display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+li{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+
+.navlist{
+    display: flex;
+    gap : 3rem;
+    
+
+}
+.navlinks{
+    color: var(--white-clr);
+    font-size: .9rem;
+    letter-spacing: .1rem;
+    position : relative;
+    text-transform: uppercase;
+}
+
+.active{
+    color: var(--yellow-clr);
+}
+.navlinks:hover{
+    color: var(--yellow-clr);
+    transition : .5s ease-in-out;
+}
+
+.navlinks::before,
+.active::before{
+    content: '';
+    position:absolute;
+    background: var(--yellow-clr);
+    width: 0;
+    height: .1rem;
+    bottom: -10px;
+    left: 0;
+    transition: .5s ease-in-out;
+
+}
+
+.navlinks:hover::before,
+.active::before{
+    width: 100%;
+}
+
+.fa-bars{
+    font-size: 1.7rem;
+    color: var(--white-clr);
+}
+
+.hamburger{
+    display: none;
+    
+}
+
+img{
+    max-width: 100%;
+    height: auto;
+}
+.image-container{
+    width: 24rem;
+    position: relative;
+
+
+}
+.image-container::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: var(--yellow-clr);
+    border-radius: 50%;
+    z-index: -1;
+    transform: rotate(60deg);
+}
+
+.hero-section{
+    isolation: isolate;
+    display: flex;
+    align-items: center;
+    gap: 13rem;
+
+}
+
+.image-container::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+
+
+    background: linear-gradient(
+        transparent, 
+        var(--black-clr) 80%
+    ) ;
+    height: 6rem;
+    width: 100%;
+
+}
+
+h4{
+    color: var(--yellow-clr);
+    font-size: 1.1rem;
+    font-weight:  600;
+    text-transform: uppercase;
+    letter-spacing: .2rem;
+
+
+}
+
+
